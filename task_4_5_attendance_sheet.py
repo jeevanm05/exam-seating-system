@@ -8,7 +8,6 @@ from task_3_5_save_and_load_plan import load_seating_plan
 COLLEGE_NAME = "Meridian Institute of Technology"
 EXAM_TITLE = "End Semester Examinations - May 2027"
 
-
 def create_attendance_sheet(room, room_students, output_path):
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
 
