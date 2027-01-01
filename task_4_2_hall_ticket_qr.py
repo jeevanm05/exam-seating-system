@@ -10,7 +10,7 @@ def generate_qr_code(roll_no, qr_folder="output/temp_qr"):
     os.makedirs(qr_folder, exist_ok=True)
     qr_path = os.path.join(qr_folder, f"{roll_no}.png")
 
-    qr_img = qrcode.make(roll_no)  # Holds ONLY the roll number
+    qr_img = qrcode.make(roll_no).convert("RGB")  # Convert to RGB for PDF viewer compatibility
     qr_img.save(qr_path)
     return qr_path
 
